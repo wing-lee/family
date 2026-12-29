@@ -53,7 +53,7 @@
     {
       "id": "p111",
       "name": "Kwok On (國安)",
-      "photo": "",
+      "photo": "photos/kwok-on.png",
       "location": "Hong Kong / Warrington",
       "notes": "",
       "parents": ["p11"],
@@ -63,7 +63,7 @@
     {
       "id": "p112",
       "name": "Kwai Wing",
-      "photo": "",
+      "photo": "photos/kwai-wing.png",
       "location": "Hull",
       "notes": "",
       "parents": ["p11"],
@@ -73,7 +73,7 @@
     {
       "id": "p113",
       "name": "Kwok Kee",
-      "photo": "",
+      "photo": "photos/kwok-kee.png",
       "location": "Hong Kong",
       "notes": "",
       "parents": ["p11"],
@@ -83,7 +83,7 @@
     {
       "id": "p121",
       "name": "Kwok Kwong",
-      "photo": "",
+      "photo": "photos/kwok-kwong.png",
       "location": "Hong Kong",
       "notes": "",
       "parents": ["p12"],
@@ -93,7 +93,7 @@
     {
       "id": "p122",
       "name": "Kwok Lun",
-      "photo": "",
+      "photo": "photos/kwok-loon.png",
       "location": "Hong Kong",
       "notes": "",
       "parents": ["p12"],
@@ -113,7 +113,7 @@
     {
       "id": "p124",
       "name": "Kwok Sing",
-      "photo": "",
+      "photo": "photos/kwok-sing",
       "location": "Hong Kong / Hull",
       "notes": "",
       "parents": ["p12"],
@@ -123,7 +123,7 @@
     {
       "id": "p1111",
       "name": "Hiu Yan (Eva)",
-      "photo": "",
+      "photo": "photos/eva.png",
       "location": "Warrington",
       "notes": "",
       "parents": ["p111"],
@@ -163,7 +163,7 @@
     {
       "id": "p1121",
       "name": "Wing Chung (Raymond)",
-      "photo": "",
+      "photo": "photos/raymond.png",
       "location": "Leeds / Grimsby",
       "notes": "",
       "parents": ["p112"],
@@ -183,7 +183,7 @@
     {
       "id": "p1131",
       "name": "Chun Ho",
-      "photo": "",
+      "photo": "photos/chun.png",
       "location": "Adelaide",
       "notes": "",
       "parents": ["p113"],
@@ -233,7 +233,7 @@
     {
       "id": "p1211",
       "name": "Steve",
-      "photo": "",
+      "photo": "photos/steve.png",
       "location": "London",
       "notes": "",
       "parents": ["p121"],
@@ -283,7 +283,7 @@
     {
       "id": "p1241",
       "name": "Edward",
-      "photo": "",
+      "photo": "photos/edward.png",
       "location": "Hong Kong",
       "notes": "",
       "parents": ["p124"],
@@ -362,7 +362,7 @@
     {
       "id": "p141",
       "name": "Kwok Hung",
-      "photo": "",
+      "photo": "photos/kwok-hung.png",
       "location": "London",
       "notes": "",
       "parents": ["p14"],
@@ -442,7 +442,7 @@
     {
       "id": "p1411",
       "name": "Alan",
-      "photo": "",
+      "photo": "photos/alan.png",
       "location": "London",
       "notes": "",
       "parents": ["p141"],
@@ -482,7 +482,7 @@
     {
       "id": "p1412",
       "name": "Pauline",
-      "photo": "",
+      "photo": "photos/pauline.png",
       "location": "Kent",
       "notes": "",
       "parents": ["p141"],
@@ -502,7 +502,7 @@
     {
       "id": "p1413",
       "name": "Julia",
-      "photo": "",
+      "photo": "photos/julia.png",
       "location": "London",
       "notes": "",
       "parents": ["p141"],

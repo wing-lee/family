@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Our Family Tree</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        color: #213b32;
+        background: #f3f7f4;
+      }
+      body {
+        margin: 0;
+      }
+      header {
+        background: #17664c;
+        color: white;
+        padding: 24px 5%;
+      }
+      h1 {
+        margin: 0;
+      }
+      main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+      }
+      button,
+      input {
+        font: inherit;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #a9c1b6;
+      }
+      button {
+        cursor: pointer;
+        background: white;
+      }
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid orange;
+      }
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+      .toolbar input {
+        flex: 1;
+        min-width: 180px;
+      }
+      .tabs button[aria-pressed="true"] {
+        background: #17664c;
+        color: white;
+      }
+      .panel {
+        background: white;
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: 0 2px 10px #0001;
+        overflow: auto;
+        min-height: 250px;
+      }
+      .person {
+        display: inline-block;
+        vertical-align: top;
+        text-align: left;
+        border: 1px solid #b4d5c4;
+        border-radius: 10px;
+        background: #eef8f1;
+        padding: 12px;
+        margin: 5px;
+        min-width: 145px;
+        max-width: 240px;
+        cursor: pointer;
+        color: #183b2e;
+      }
+      .person:hover {
+        background: #dbefe2;
+      }
+      .person strong {
+        display: block;
+      }
+      .person small {
+        color: #496658;
+      }
+      .branch {
+        margin: 10px 0 10px 22px;
+        border-left: 2px solid #b5d2c3;
+        padding-left: 15px;
+      }
+      .roots {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .root {
+        min-width: 220px;
+      }
+      .network {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .detail {
+        margin-top: 18px;
+        background: #e8f3ed;
+        padding: 15px;
+        border-radius: 10px;
+      }
+      .muted {
+        color: #566b60;
+      }
+      .hidden {
+        display: none;
+      }
+      footer {
+        text-align: center;
+        padding: 24px;
+        color: #52665b;
+      }
+      @media (max-width: 600px) {
+        main {
+          padding: 12px;
+        }
+        .panel {
+          padding: 12px;
+        }
+        .branch {
+          margin-left: 9px;
+          padding-left: 9px;
+        }
+        .person {
+          min-width: 110px;
+        }
+      }
+      .graph {
+        position: relative;
+        overflow: auto;
+        padding: 20px 8px 30px;
+      }
+      .graph-inner {
+        position: relative;
+        min-width: max-content;
+      }
+      .generation {
+        display: flex;
+        justify-content: center;
+        gap: 28px;
+        margin-bottom: 75px;
+        position: relative;
+        z-index: 1;
+      }
+      .generation .person {
+        width: 160px;
+        min-height: 65px;
+        flex: 0 0 160px;
+        margin: 0;
+        text-align: center;
+      }
+      .connectors {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+      }
+      .connectors path {
+        fill: none;
+        stroke: #4a9674;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+      }
+      .legend {
+        font-size: 0.9rem;
+        color: #52665b;
+        margin: 0 0 15px;
+      }
+      .graph-viewport {
+        overflow: auto;
+        max-height: 70vh;
+        cursor: grab;
+        touch-action: pan-x pan-y;
+      }
+      .graph-viewport:active {
+        cursor: grabbing;
+      }
+      .graph-tools {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      .graph-tools button {
+        padding: 6px 10px;
+      }
+      .graph-canvas {
+        width: max-content;
+        min-width: 100%;
+      }
+      .node-wrap {
+        width: 160px;
+        flex: 0 0 160px;
+        text-align: center;
+      }
+      .generation .node-wrap .person {
+        width: 160px;
+        min-width: 160px;
+        max-width: 160px;
+        box-sizing: border-box;
+      }
+      .branch-toggle {
+        display: block;
+        font-size: 12px;
+        padding: 4px 7px;
+        margin: 5px auto;
+        background: #e4f1e8;
+        border: 1px solid #a4c4b1;
+      }
+      .graph-inner {
+        width: max-content;
+        min-width: 100%;
+      }
+      .generation {
+        align-items: flex-start;
+      }
+      .graph {
+        overflow: visible;
+      }
+      .avatar {
+        display: flex;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #d4e7db;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 7px;
+        font-size: 23px;
+        overflow: hidden;
+      }
+      .avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .person small {
+        display: block;
+        margin-top: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>🌳 Our Family Tree</h1>
+      <p>Discover the people and connections in our family.</p>
+    </header>
+    <main>
+      <div class="toolbar">
+        <input
+          id="search"
+          aria-label="Search family members"
+          placeholder="Search family members…"
+        />
+        <div class="tabs">
+          <button id="treeBtn" aria-pressed="true">Family tree</button>
+          <button id="networkBtn" aria-pressed="false">Family network</button>
+        </div>
+      </div>
+      <section class="panel">
+        <div id="view" aria-live="polite">Loading family tree…</div>
+        <div id="detail" class="detail hidden"></div>
+      </section>
+      <p class="muted">
+        Select a person to explore their relationships. This site is read-only.
+      </p>
+    </main>
+    <footer>Made for our family ♥</footer>
+    <script src="app.js" defer></script>
+  </body>
+</html>

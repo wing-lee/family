@@ -1,0 +1,463 @@
+{
+  "people": [
+    {
+      "id": "p1",
+      "name": "great grand dad Lee",
+      "location": "",
+      "photo": "",
+      "notes": "Don't know the name.",
+      "parents": [],
+      "partners": []
+    },
+
+    {
+      "id": "p11",
+      "name": "Lee King",
+      "location": "",
+      "photo": "",
+      "notes": "",
+      "parents": ["p1"],
+      "partners": []
+    },
+
+    {
+      "id": "p12",
+      "name": "Lee grand uncle 1",
+      "photo": "",
+      "location": "",
+      "notes": "",
+      "parents": ["p1"],
+      "partners": []
+    },
+
+    {
+      "id": "p13",
+      "name": "Lee grand uncle 2",
+      "photo": "",
+      "location": "",
+      "notes": "",
+      "parents": ["p1"],
+      "partners": []
+    },
+
+    {
+      "id": "p14",
+      "name": "Lee grand uncle 3",
+      "photo": "",
+      "location": "",
+      "notes": "",
+      "parents": ["p1"],
+      "partners": []
+    },
+
+    {
+      "id": "p111",
+      "name": "Kwok On (國安)",
+      "photo": "",
+      "location": "Hong Kong / Warrington",
+      "notes": "",
+      "parents": ["p11"],
+      "partners": []
+    },
+
+    {
+      "id": "p112",
+      "name": "Kwai Wing",
+      "photo": "",
+      "location": "Hull",
+      "notes": "",
+      "parents": ["p11"],
+      "partners": []
+    },
+
+    {
+      "id": "p113",
+      "name": "Kwok Kee",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p11"],
+      "partners": []
+    },
+
+    {
+      "id": "p121",
+      "name": "Kwok Kwong",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p12"],
+      "partners": []
+    },
+
+    {
+      "id": "p122",
+      "name": "Kwok Lun",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p12"],
+      "partners": []
+    },
+
+    {
+      "id": "p123",
+      "name": "Lee uncle 1",
+      "photo": "",
+      "location": "",
+      "notes": "",
+      "parents": ["p12"],
+      "partners": []
+    },
+
+    {
+      "id": "p124",
+      "name": "Kwok Sing",
+      "photo": "",
+      "location": "Hong Kong / Hull",
+      "notes": "",
+      "parents": ["p12"],
+      "partners": []
+    },
+
+    {
+      "id": "p1111",
+      "name": "Hiu Yan (Eva)",
+      "photo": "",
+      "location": "Warrington",
+      "notes": "",
+      "parents": ["p111"],
+      "partners": []
+    },
+
+    {
+      "id": "p11111",
+      "name": "Edan",
+      "photo": "",
+      "location": "Warrington",
+      "notes": "",
+      "parents": ["p1111"],
+      "partners": []
+    },
+
+    {
+      "id": "p1112",
+      "name": "Ka Yan (Eve)",
+      "photo": "photos/eve.jpg",
+      "location": "Leeds",
+      "notes": "",
+      "parents": ["p111"],
+      "partners": []
+    },
+  
+    {
+      "id": "p11121",
+      "name": "Libby",
+      "photo": "",
+      "location": "Leeds",
+      "notes": "",
+      "parents": ["p1112"],
+      "partners": []
+    },
+
+    {
+      "id": "p1121",
+      "name": "Wing Chung (Raymond)",
+      "photo": "",
+      "location": "Leeds / Grimsby",
+      "notes": "",
+      "parents": ["p112"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1122",
+      "name": "Wing Yi",
+      "photo": "photos/wing.png",
+      "location": "Leeds",
+      "notes": "",
+      "parents": ["p112"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1131",
+      "name": "Chun Ho",
+      "photo": "",
+      "location": "Adelaide",
+      "notes": "",
+      "parents": ["p113"],
+      "partners": []
+    },
+
+    {
+      "id": "p11311",
+      "name": "Cassie",
+      "photo": "",
+      "location": "Adelaide",
+      "notes": "",
+      "parents": ["p1131"],
+      "partners": []
+    },
+
+    {
+      "id": "p11312",
+      "name": "Jayden",
+      "photo": "",
+      "location": "Adelaide",
+      "notes": "",
+      "parents": ["p1131"],
+      "partners": []
+    },
+
+    {
+      "id": "p11313",
+      "name": "Angus",
+      "photo": "",
+      "location": "Adelaide",
+      "notes": "",
+      "parents": ["p1131"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1132",
+      "name": "Lok Kit",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p113"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1211",
+      "name": "Steve",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p121"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1212",
+      "name": "David",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p121"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1213",
+      "name": "Richard",
+      "photo": "",
+      "location": "Ireland",
+      "notes": "",
+      "parents": ["p121"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1221",
+      "name": "Ka Wo",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p122"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1222",
+      "name": "Stephen",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p122"],
+      "partners": []
+    },
+  
+    {
+      "id": "p1241",
+      "name": "Edward",
+      "photo": "",
+      "location": "Hong Kong",
+      "notes": "",
+      "parents": ["p124"],
+      "partners": []
+    },
+
+    {
+      "id": "p131",
+      "name": "Kowk Yan",
+      "photo": "",
+      "location": "Hull",
+      "notes": "",
+      "parents": ["p13"],
+      "partners": []
+    },
+
+    {
+      "id": "p1311",
+      "name": "Lee cousin 1",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p131"],
+      "partners": []
+    },
+
+    {
+      "id": "p1312",
+      "name": "Lee cousin 2",
+      "photo": "",
+      "location": "",
+      "notes": "",
+      "parents": ["p131"],
+      "partners": []
+    },
+
+    {
+      "id": "p1313",
+      "name": "Lisa",
+      "photo": "",
+      "location": "Hull",
+      "notes": "",
+      "parents": ["p131"],
+      "partners": []
+    },
+
+    {
+      "id": "p1314",
+      "name": "Lee cousin 3",
+      "photo": "",
+      "location": "Hull",
+      "notes": "",
+      "parents": ["p131"],
+      "partners": []
+    },
+
+    {
+      "id": "p132",
+      "name": "Twin uncle 1",
+      "location": "Hull",
+      "notes": "",
+      "parents": ["p13"],
+      "partners": []
+    }, 
+
+    {
+      "id": "p133",
+      "name": "Twin uncle 2",
+      "photo": "",
+      "location": "Manchester",
+      "notes": "",
+      "parents": ["p13"],
+      "partners": []
+    },
+
+    {
+      "id": "p141",
+      "name": "Kwok Hung",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p14"],
+      "partners": []
+    },
+
+    {
+      "id": "p142",
+      "name": "Lee uncle 3",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p14"],
+      "partners": []
+    },
+
+    {
+      "id": "p1411",
+      "name": "Alan",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p141"],
+      "partners": []
+    },
+
+    {
+      "id": "p14111",
+      "name": "Lee niece 1",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p1411"],
+      "partners": []
+    },
+
+    {
+      "id": "p14112",
+      "name": "Lee nephew 1",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p1411"],
+      "partners": []
+    },
+
+    {
+      "id": "p14113",
+      "name": "Lee niece 2",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p1411"],
+      "partners": []
+    },
+
+    {
+      "id": "p1412",
+      "name": "Pauline",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p141"],
+      "partners": []
+    },
+
+    {
+      "id": "p14121",
+      "name": "Cyrus",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p1412"],
+      "partners": []
+    },
+
+    {
+      "id": "p1413",
+      "name": "Julia",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p141"],
+      "partners": []
+    },
+
+    {
+      "id": "p14131",
+      "name": "Alexander",
+      "photo": "",
+      "location": "London",
+      "notes": "",
+      "parents": ["p1413"],
+      "partners": []
+    }
+
+  ]
+}
